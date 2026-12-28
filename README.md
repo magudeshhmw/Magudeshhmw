@@ -1,66 +1,111 @@
-<div align="center">
-  <img src="https://media.giphy.com/media/l0HlTJp2vQ9i0G3yS/giphy.gif" alt="AI Brain Animation" width="100%">
-  <h1><span style="background: linear-gradient(to right, #8e44ad, #3498db); -webkit-background-clip: text; color: transparent;">MAGUDESHWARAN // AI ARCHITECT</span></h1>
-  <h3><span style="color:#00e676;">[ STATUS: ONLINE ]</span> // Building the Future of Intelligent Systems</h3>
-</div>
-
----
-
-### **[ CORE SYSTEMS ]** > *Activating Key Projects*
-
--   **`PROJECT: PENT-AI-GEN`** -   **TYPE**: Multi-Agent Financial AI OS
-    -   **IMPACT**: Predicts market trends, simulates scenarios, executes complex financial decisions faster than human capacity.
-    -   <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=flat&logo=github" alt="Active Status"/>
-
--   **`PROJECT: LEGIS SYNAPSE`** -   **TYPE**: AI-Powered Legal Document Simplifier (NLP)
-    -   **IMPACT**: Transforms complex legal jargon into understandable, actionable intelligence.
-    -   <img src="https://img.shields.io/badge/Status-In%20Development-yellow?style=flat&logo=github" alt="In Development Status"/>
-
----
-
-### **[ NEURAL NETWORK EXPANSION ]** > *Current Learning Trajectory*
-
--   **AGENTS & AGI**: Mastering architectures for Artificial General Intelligence.
--   **MULTI-AGENT SYSTEMS**: Designing complex, collaborative AI ecosystems.
--   **ADVANCED AI FRAMEWORKS**: Exploring the cutting edge of AI development.
-
----
-
-### **[ SKILL MATRIX // DEPLOYED TECHNOLOGIES ]** > *Core Competencies*
-
-| CATEGORY            | SKILLS & TOOLS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| :------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **`AI / ML / DL`** | <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| **`WEB / CLOUD`** | <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| **`PROWESS`** | <img src="https://img.shields.io/badge/AI_Agent_Developer-blueviolet?style=for-the-badge&logo=ai&logoColor=white"/> <img src="https://img.shields.io/badge/Chatbot_Creator-purple?style=for-the-badge&logo=messenger&logoColor=white"/> <img src="https://img.shields.io/badge/Data_Scientist-orange?style=for-the-badge&logo=datascience&logoColor=white"/> <img src="https://img.shields.io/badge/Problem_Solver-red?style=for-the-badge&logo=hackthebox&logoColor=white"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-
----
-
-### **[ SYSTEM PERFORMANCE ]** > *GitHub Activity Metrics*
+<a href="https://magudeshhmw.github.io/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Magudeshwaran H, AI developer and vibe coder. I build AI agents and LLM apps, from idea to live."></picture></a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=magudeshhmw&show_icons=true&count_private=true&theme=vue-dark&hide_border=true&bg_color=282c34" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=magudeshhmw&theme=vue-dark&hide_border=true&bg_color=282c34" alt="GitHub Streak" />
+<a href="https://magudeshhmw.github.io/"><b>Portfolio</b></a> ·
+<a href="https://www.linkedin.com/in/magudesh/"><b>LinkedIn</b></a> ·
+<a href="https://magudeshhmw.github.io/gallery.html"><b>Event photos</b></a> ·
+<a href="https://magudeshhmw.github.io/#contact"><b>Say hello</b></a>
 </p>
 
----
+## Things I've shipped
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00e676&center=true&vCenter=true&width=600&lines=Autonomous+AI+Systems+Activated...;Optimizing+Intelligent+Agents...;Redefining+Digital+Frontiers..." alt="Typing SVG" />
-</div>
-
----
-
-### **[ ESTABLISH SECURE CONNECTION ]** > *Direct Uplinks*
+Each drawing shows how the project works. Pick one to read the code.
 
 <p align="center">
-  <a href="https://linkedin.com/in/magudesh" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://magudeshhmw.github.io/its_me/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-D946EF?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  <a href="https://www.hackerrank.com/profile/magudeshhmw" target="_blank"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" /></a>
+<a href="https://github.com/magudeshhmw/PentAiGen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pentaigen-dark.svg"><img src="assets/card-pentaigen-light.svg" width="410" alt="PentAiGen: five AI agents, one financial insight. Gemini, MCP, Flask."></picture></a>
+<a href="https://github.com/magudeshhmw/Google-Tunix-Hack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aletheia-dark.svg"><img src="assets/card-aletheia-light.svg" width="410" alt="Aletheia: reasons four ways, then votes. Tunix, DPO, TPU."></picture></a>
+<a href="https://github.com/magudeshhmw/AudioFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audioflow-dark.svg"><img src="assets/card-audioflow-light.svg" width="410" alt="AudioFlow: one PC, every speaker, in sync. C#, .NET, Kotlin."></picture></a>
+<a href="https://github.com/magudeshhmw/AgriGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agriguard-dark.svg"><img src="assets/card-agriguard-light.svg" width="410" alt="AgriGuard: photograph a leaf, get a diagnosis. TypeScript, Gemini."></picture></a>
+<a href="https://github.com/magudeshhmw/ExplainIt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-explainit-dark.svg"><img src="assets/card-explainit-light.svg" width="410" alt="ExplainIt: diff in, plain English out. Python, Bedrock, Gemini."></picture></a>
+<a href="https://github.com/magudeshhmw/TaskSlicer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-taskslicer-dark.svg"><img src="assets/card-taskslicer-light.svg" width="410" alt="TaskSlicer: big scary task, small easy steps. Python, Streamlit."></picture></a>
 </p>
 
----
+## This network is trained by visitors
 
-<div align="center">
-  <pre style="color:#61dafb;">// END OF TRANSMISSION //</pre>
-</div>
+Every glowing neuron is someone who stopped by. The pulsing one is waiting for you. Press the button, choose **Create**, and your handle goes live here in a few minutes.
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/network-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/network-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg"><img src="assets/network-light.svg" width="100%" alt="A neural network where each lit neuron carries the handle of a visitor"></picture>
+
+<p align="center"><a href="https://github.com/magudeshhmw/Magudeshhmw/issues/new?title=Light+up+a+neuron&body=Just+press+Create.+Your+handle+joins+the+network+in+a+minute+or+two."><img src="assets/button.svg" width="260" alt="Light up a neuron"></a></p>
+
+## How I got here
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/journey-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/journey-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg"><img src="assets/journey-light.svg" width="100%" alt="2023: Web Intern, Auro Tech Solutions. 2024: ML Intern, ABE Intelligence Group. 2024: ML Intern, Nura AI. 2026: Gen AI App Dev Intern, Zensar Technologies. Now: AI developer working with agents, LLMs and MCP."></picture>
+
+## What I build with
+
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/toolbox-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/toolbox-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg"><img src="assets/toolbox-light.svg" width="100%" alt="Gemini, LangGraph, MCP, LangChain, Claude Code, Ollama, Vertex AI, Cursor, AI Studio, GitHub Copilot, Python, PyTorch, FastAPI, Hugging Face, TensorFlow, Pandas, Streamlit, scikit-learn, Flask, OpenCV, Firebase, Vercel"></picture>
+
+## Where you'll find me
+
+At developer events, meeting people who build. Every event has its own album in the [photo gallery](https://magudeshhmw.github.io/gallery.html).
+
+<a href="https://magudeshhmw.github.io/gallery.html"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/events-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/events-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/events-dark.svg"><img src="assets/events-light.svg" width="100%" alt="Photos of Magudeshwaran at GitHub Universe, Microsoft Build, AWS Summit, GDG DevFest, AMD AI DevDay, Agentic AI Day, AI DevCon India and Google AI Labs"></picture></a>
+
+## Prompt me
+
+You've read enough READMEs that talk at you. Choose a question instead.
+
+<details>
+<summary><b>I'm hiring. Give me the short version.</b></summary>
+<br>
+
+I'm an AI developer who takes generative AI features from prototype to delivery, and I test what I ship.
+
+| When | Where | What I did |
+| :-- | :-- | :-- |
+| Now | Independent | Multi-agent systems with Gemini and MCP |
+| Mar to Aug 2026 | Zensar Technologies | Gen AI Application Developer Intern: LLM apps, prompt design, testing |
+| 2024 | Nura AI, ABE Intelligence Group | Machine learning internships: data prep, training, evaluation |
+| 2023 to 2024 | Auro Tech Solutions | Web intern: responsive client sites and APIs |
+
+I'm open to roles, internships and collaborations. **[Send me a message](https://magudeshhmw.github.io/#contact)** and I usually reply within a day.
+
+</details>
+
+<details>
+<summary><b>Show me something I can try right now.</b></summary>
+<br>
+
+- **[AgriGuard](https://agri-guard-sable.vercel.app)** runs in your browser. Give it a photo of a leaf and it checks the crop's health.
+- **[AudioFlow](https://github.com/magudeshhmw/AudioFlow/releases/latest)** is a Windows app. Play one song on every speaker you own and control it from your phone.
+- **[Sri Sai Cottage Industries](https://srisaicottage.vercel.app/)** is the online store I built for my family's business.
+
+</details>
+
+<details>
+<summary><b>What does "vibe coder" mean in practice?</b></summary>
+<br>
+
+I describe the outcome, build it with AI tools, then check the result as if someone else wrote it. The speed comes from the tools. The quality comes from evaluating what they produce.
+
+- **To build:** Claude Code, Cursor, GitHub Copilot, AI Studio
+- **For agents and LLMs:** Gemini, LangChain, LangGraph, MCP, Ollama, Vertex AI
+- **For models and data:** Python, PyTorch, TensorFlow, scikit-learn, Hugging Face, Pandas
+- **To ship:** FastAPI, Flask, Streamlit, Firebase, Vercel
+
+</details>
+
+<details>
+<summary><b>What have you been learning?</b></summary>
+<br>
+
+| When | Course or award | From |
+| :-- | :-- | :-- |
+| Dec 2025 | GenAI Academy 2.0, graduate | Google Cloud and Hack2Skill |
+| Dec 2025 | 5-Day AI Agents Intensive | Google and Kaggle |
+| Dec 2025 | Startup School: Prompt to Prototype | Google for Startups |
+| Oct 2025 | Introduction to Large Language Models | NPTEL, IIT Madras |
+| Sep 2025 | Agentic AI Day, finalist | Google Cloud and Hack2Skill |
+
+I'm also a Google Student Ambassador.
+
+</details>
+
+<details>
+<summary><b>I have an idea. Want to build it together?</b></summary>
+<br>
+
+Probably, yes. Hackathon teams and odd weekend ideas are both welcome. **[Tell me about it](https://magudeshhmw.github.io/#contact)**.
+
+</details>
