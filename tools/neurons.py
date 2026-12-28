@@ -28,7 +28,7 @@ def nodes():
         order += [col.pop(0) for col in cols if col]
     return order
 
-def phone(now, epoch, t):
+def phone(now, epoch, t, fired):
     """Small screens: a compact network, with the newest handles listed large enough to read."""
     k = lambda p: (34 + (p[0] - 46) * .55, 176 + (p[1] - 232) * .62)
     pts = nodes(); lit = pts[:len(now)]
@@ -52,7 +52,7 @@ def phone(now, epoch, t):
     s += f'<text x="24" y="40" fill="{t["mut"]}">epoch {epoch}</text><text x="396" y="40" text-anchor="end" fill="{t["mut"]}">{len(now)}/{SIZE} lit</text>'
     s += f'<text x="24" y="336" fill="{t["mut"]}">newest</text>'
     for i, name in enumerate(now[::-1][:6]):
-        name = name if len(name) <= 14 else name[:13] + "…"
+        name = label(name, fired[name], 14)
         x, y = 34 + i % 2 * 196, 372 + i // 2 * 36
         s += f'<circle cx="{x}" cy="{y-6}" r="6" fill="{t["hot"]}"/><text x="{x+14}" y="{y}" fill="{t["ink"]}">{name}</text>'
     if len(now) < 6:
@@ -60,7 +60,13 @@ def phone(now, epoch, t):
         s += f'<circle class="i" cx="{x}" cy="{y-6}" r="5" fill="{t["bg"]}" stroke="{t["hot"]}" stroke-width="2.5"/><text x="{x+14}" y="{y}" fill="{t["ink"]}">you?</text>'
     return s + "</svg>"
 
-def render(people):
+def label(name, times, room):
+    tail = f" ×{times}" if times > 1 else ""
+    room -= len(tail)
+    return (name if len(name) <= room else name[:room - 1] + "…") + tail
+
+def render(fired):
+    people = list(fired)
     pts = nodes()
     epoch = max(0, len(people) - 1) // SIZE + 1
     now = people[(epoch - 1) * SIZE:]
@@ -89,7 +95,7 @@ def render(people):
             s += f'<path d="{d}" stroke="{t["hot"]}" stroke-opacity=".45" stroke-width="1.6"/><path class="w" d="{d}" stroke="{t["core"]}" stroke-width="3.5" stroke-linecap="round"/>'
         for i, (x, y, c) in enumerate(pts):
             if i < len(now):
-                name = now[i] if len(now[i]) <= 15 else now[i][:14] + "…"
+                name = label(now[i], fired[now[i]], 15)
                 s += (f'<circle class="i" style="animation-delay:-{i*.4:.1f}s" cx="{x}" cy="{y:.0f}" r="17" fill="{t["hot"]}" fill-opacity=".28"/>'
                       f'<circle cx="{x}" cy="{y:.0f}" r="10" fill="{t["hot"]}"/><circle cx="{x}" cy="{y:.0f}" r="4" fill="{t["core"]}"/>'
                       f'<text x="{x+17}" y="{y+4.5:.0f}" fill="{t["ink"]}" stroke="{t["bg"]}" stroke-width="5" stroke-linejoin="round" paint-order="stroke">{name}</text>')
@@ -99,19 +105,23 @@ def render(people):
                     s += (f'<circle class="n" cx="{x}" cy="{y:.0f}" r="18" fill="none" stroke="{t["hot"]}" stroke-width="3"/><circle cx="{x}" cy="{y:.0f}" r="9" fill="{t["bg"]}" stroke="{t["hot"]}" stroke-width="3"/>'
                           f'<text x="{x+17}" y="{y+6:.0f}" fill="{t["ink"]}" stroke="{t["bg"]}" stroke-width="6" stroke-linejoin="round" paint-order="stroke" style="font-size:18px">you?</text>')
         s += f'<text x="28" y="36" fill="{t["mut"]}" style="font-size:16px">epoch {epoch}</text><text x="812" y="36" text-anchor="end" fill="{t["mut"]}" style="font-size:16px">{len(now)}/{SIZE} lit</text></svg>'
-        (ROOT / "assets" / f"network-phone-{mode}.svg").write_text(phone(now, epoch, t), encoding="utf-8", newline="\n")
+        (ROOT / "assets" / f"network-phone-{mode}.svg").write_text(phone(now, epoch, t, fired), encoding="utf-8", newline="\n")
         (ROOT / "assets" / f"network-{mode}.svg").write_text(s, encoding="utf-8", newline="\n")
 
 if __name__ == "__main__":
-    people = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else ["magudeshhmw"]
-    seen = {p.lower() for p in people}
+    # {handle: number of times they pressed the button}, in order of arrival
+    fired = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {}
+    handle = {p.lower(): p for p in fired}
     if sys.argv[1:2] == ["--where"]:
-        i = [p.lower() for p in people].index(sys.argv[2].lower())
-        print(f"neuron {i % SIZE + 1} of {SIZE} in epoch {i // SIZE + 1}")
+        me = handle[sys.argv[2].lower()]
+        i = list(fired).index(me)
+        again = f" and it has now fired {fired[me]} times" if fired[me] > 1 else ""
+        print(f"neuron {i % SIZE + 1} of {SIZE} in epoch {i // SIZE + 1}{again}")
         sys.exit()
     for login in sys.argv[1:]:
         # GitHub handles are letters, digits and hyphens; anything else (bots, junk) is ignored.
-        if re.fullmatch(r"[A-Za-z0-9-]{1,39}", login) and login.lower() not in seen:
-            people.append(login); seen.add(login.lower())
-    DATA.write_text(json.dumps(people, indent=1) + "\n", encoding="utf-8", newline="\n")
-    render(people)
+        if re.fullmatch(r"[A-Za-z0-9-]{1,39}", login):
+            me = handle.setdefault(login.lower(), login)
+            fired[me] = fired.get(me, 0) + 1
+    DATA.write_text(json.dumps(fired, indent=1) + "\n", encoding="utf-8", newline="\n")
+    render(fired)

@@ -22,11 +22,17 @@ Each drawing shows how the project works. Pick one to read the code.
 
 ## This network is trained by visitors
 
-Every glowing neuron is someone who stopped by. The pulsing one is waiting for you. Press the button, choose **Create**, and your handle goes live here in a few minutes.
+Every glowing neuron is someone who stopped by. The pulsing one is waiting for you.
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/network-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/network-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg"><img src="assets/network-light.svg" width="100%" alt="A neural network where each lit neuron carries the handle of a visitor"></picture>
+1. Click the network or the button below. GitHub opens a page that is already filled in.
+2. Press the green **Create** button there. Nothing to type.
+3. Come back in about five minutes and refresh. Your handle is in the network.
 
-<p align="center"><a href="https://github.com/magudeshhmw/Magudeshhmw/issues/new?title=Light+up+a+neuron&body=Just+press+Create.+Your+handle+joins+the+network+in+a+minute+or+two."><img src="assets/button.svg" width="260" alt="Light up a neuron"></a></p>
+Been here before? Do it again and your neuron fires once more.
+
+<a href="https://github.com/magudeshhmw/Magudeshhmw/issues/new?title=Light+up+a+neuron&body=Press+the+green+Create+button+below+and+you+are+in.+Nothing+to+type."><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/network-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/network-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/network-dark.svg"><img src="assets/network-light.svg" width="100%" alt="A neural network where each lit neuron carries the handle of a visitor"></picture></a>
+
+<p align="center"><a href="https://github.com/magudeshhmw/Magudeshhmw/issues/new?title=Light+up+a+neuron&body=Press+the+green+Create+button+below+and+you+are+in.+Nothing+to+type."><img src="assets/button.svg" width="260" alt="Light up a neuron"></a></p>
 
 ## How I got here
 
